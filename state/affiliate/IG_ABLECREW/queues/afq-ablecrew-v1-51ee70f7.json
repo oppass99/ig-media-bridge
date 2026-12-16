@@ -2,7 +2,7 @@
  "schema_version": "affiliate-cloud-1.0",
  "queue_ref": "afq-ablecrew-v1-51ee70f7",
  "queue_version": 1,
- "state": "DRAFT",
+ "state": "APPROVED",
  "account": "IG_ABLECREW",
  "channel_profile": "ALI_EN",
  "created_at": "2026-10-22T11:17:52.579779+00:00",
@@ -27,5 +27,6 @@
   }
  ],
  "manifest_file": "afq-ablecrew-v1-51ee70f7.manifest.enc",
- "manifest_sha256": "d8f78f77534a7d602547e80a47f95735e8f04652557f8a03168a59de45087f5b"
+ "manifest_sha256": "d2c5ace2d331661337cb673e1b33ac4105eb2979d40edcde3087ba45428f8a3d",
+ "approved_at": "2026-12-16T13:52:22.278159+00:00"
 }
