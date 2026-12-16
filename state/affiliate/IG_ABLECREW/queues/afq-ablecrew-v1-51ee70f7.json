@@ -16,8 +16,8 @@
    "bundle_asset": "afb-919f5c5aeea12f354a15-ce4b1ffe9338.bin",
    "bundle_sha256": "ce4b1ffe9338ddf83c70a5f81af1e2b125689dcccaba4756042a3e5cdb1f5be8",
    "bundle_bytes": 94093188,
-   "target_at": null,
-   "status": "QUEUED",
+   "target_at": "2026-12-17T16:00:00-05:00",
+   "status": "READY",
    "attempt_count": 0,
    "last_attempt_at": null,
    "media_id": null,
@@ -27,5 +27,5 @@
   }
  ],
  "manifest_file": "afq-ablecrew-v1-51ee70f7.manifest.enc",
- "manifest_sha256": "5f6de6b0779f631b4a8d208bdd46f2af4efa1808c0eaf02e18a93628da3d57dd"
+ "manifest_sha256": "d8f78f77534a7d602547e80a47f95735e8f04652557f8a03168a59de45087f5b"
 }

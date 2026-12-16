@@ -35,7 +35,7 @@
    ],
    "TIMEZONE": "America/New_York",
    "min_spacing_hours": 4,
-   "max_attempts": 2,
+   "max_attempts": 3,
    "retry_backoff_minutes": 30,
    "retry_backoff_cap_minutes": 240,
    "catchup_max_posts_24h": 2
