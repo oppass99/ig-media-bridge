@@ -16,7 +16,7 @@
    "bundle_asset": "afb-84ffb242b93eb0855139-d0a31599da11.bin",
    "bundle_sha256": "d0a31599da1167ca784c10b2762675caaaa97d70a50954fc4446a372f9534d31",
    "bundle_bytes": 43250514,
-   "target_at": "2026-12-16T16:00:00-05:00",
+   "target_at": "2026-11-01T16:00:00-05:00",
    "status": "READY",
    "attempt_count": 1,
    "last_attempt_at": "2026-10-20T22:36:09.775754+00:00",
@@ -42,11 +42,17 @@
       "halted_at": "2026-10-20T22:36:09.775754+00:00",
       "meta_error_code": 190
      }
+    },
+    {
+     "from": "2026-12-16T16:00:00-05:00",
+     "to": "2026-11-01T16:00:00-05:00",
+     "at": "2026-12-16T13:44:00.433707+00:00",
+     "reason": "operator: one controlled cloud run now; item's own earlier (past) slot restored so it is due"
     }
    ]
   }
  ],
  "manifest_file": "afq-ablecrew-v1-b1e07f97.manifest.enc",
- "manifest_sha256": "4bffca1c3c8fd593ba187f06dcb7d7f0fe44247823e75245bb2abcd2af669565",
+ "manifest_sha256": "d4e550689e8e71eb7ed73edac0c8abbc55069e61fc3dc910fab5cded1fbdd152",
  "approved_at": "2026-10-20T01:36:24.450686+00:00"
 }
