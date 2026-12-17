@@ -17,13 +17,14 @@
    "bundle_sha256": "ce4b1ffe9338ddf83c70a5f81af1e2b125689dcccaba4756042a3e5cdb1f5be8",
    "bundle_bytes": 94093188,
    "target_at": "2026-12-17T16:00:00-05:00",
-   "status": "READY",
-   "attempt_count": 0,
-   "last_attempt_at": null,
+   "status": "POSTING",
+   "attempt_count": 1,
+   "last_attempt_at": "2026-12-17T22:34:54.761557+00:00",
    "media_id": null,
    "post_url": null,
    "published_at": null,
-   "error": null
+   "error": null,
+   "slot_at": "2026-12-17T16:00:00-05:00"
   }
  ],
  "manifest_file": "afq-ablecrew-v1-51ee70f7.manifest.enc",
