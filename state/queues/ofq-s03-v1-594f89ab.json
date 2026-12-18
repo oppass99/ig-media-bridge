@@ -78,12 +78,12 @@
    "bundle_sha256": "0468514ee17fa0212244976c49189ea91ccc632da3755ee37cc39c341be1f900",
    "bundle_bytes": 53614645,
    "target_at": "2026-12-18T18:00:00+09:00",
-   "status": "POSTING",
+   "status": "POSTED",
    "attempt_count": 1,
    "last_attempt_at": "2026-12-18T14:10:05.774618+00:00",
-   "media_id": null,
-   "post_url": null,
-   "published_at": null,
+   "media_id": "18351357217255834",
+   "post_url": "https://www.instagram.com/reel/DhF75foBnIf/",
+   "published_at": "2026-12-18T14:10:50.992949+00:00",
    "error": null
   },
   {
