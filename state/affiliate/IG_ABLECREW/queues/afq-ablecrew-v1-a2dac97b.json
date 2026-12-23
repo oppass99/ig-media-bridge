@@ -1,0 +1,32 @@
+{
+ "schema_version": "affiliate-cloud-1.0",
+ "queue_ref": "afq-ablecrew-v1-a2dac97b",
+ "queue_version": 1,
+ "state": "APPROVED",
+ "account": "IG_ABLECREW",
+ "channel_profile": "ALI_EN",
+ "created_at": "2026-12-23T23:24:56.919037+00:00",
+ "key_id": "10dd36764d71e919",
+ "items": [
+  {
+   "position": 1,
+   "item_ref": "afi-7853dcb2325f8f6f1423",
+   "item_seq": 1,
+   "source_sha256": "75cbc95d2a4c3a34dfcc6ba625b1dbca00b4a8d8375031727df9899d4fa3be9b",
+   "bundle_asset": "afb-7853dcb2325f8f6f1423-13110b13b246.bin",
+   "bundle_sha256": "13110b13b2465dd27cec1a0ae37de7c097d15d9347dc8dea02bb4bea7aeff9d0",
+   "bundle_bytes": 56281654,
+   "target_at": "2026-12-24T16:00:00-05:00",
+   "status": "READY",
+   "attempt_count": 0,
+   "last_attempt_at": null,
+   "media_id": null,
+   "post_url": null,
+   "published_at": null,
+   "error": null
+  }
+ ],
+ "manifest_file": "afq-ablecrew-v1-a2dac97b.manifest.enc",
+ "manifest_sha256": "a2a49af290eacd9ff2fd5da9740d4b0d395e41d8207551116f0a6c054ef41f6c",
+ "approved_at": "2026-12-23T23:25:15.403045+00:00"
+}
