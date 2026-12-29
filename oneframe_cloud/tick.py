@@ -231,7 +231,9 @@ def _publish_one(q, it, sd, *, env, gh, meta, workdir, clock):
             raise Blocked("SOURCE_SHA256 mismatch on runner file")
         tmp_asset = gh.upload_asset(bridge, ghapi.temp_name(), data, "video/mp4")
         gh.verify_public(tmp_asset["browser_download_url"], len(data))
-        cid = meta.create_reel(tmp_asset["browser_download_url"], mi["final_caption"])
+        # AI info label only for queues whose encrypted manifest asks for it; others unchanged
+        label = {"ai_generated": True} if man.get("is_ai_generated") is True else {}
+        cid = meta.create_reel(tmp_asset["browser_download_url"], mi["final_caption"], **label)
         meta.wait_finished(cid)
         mid = meta.publish(cid)
         published_at = clock().isoformat()

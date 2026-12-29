@@ -832,10 +832,10 @@ class OneframeCodePinned(unittest.TestCase):
         "bundle.py": "33ad3a02c3b41ef6f2bf6c67840fe429b675542f621de8ca697083af8194170b",
         "gate.py": "4523ff04c80edde87ef95eb9c18a5375296676d70023ea5949990bbc0b7e9bd2",
         "ghapi.py": "b36208b50bb7f754708d86c1c6011cf5183cab2164af82930eeafca4e9597b7e",
-        "meta.py": "e5b96ca2217d95f16f2212725dc036161b0cf2a7cb2c99d62b633aefc6a3c541",
+        "meta.py": "378bde366e6b95113254dd7c25df637437fd1f8dd7e95c56f8b9ad7e0c8edd46",
         "queue.py": "5d66d4f5aa0ae8623cd92480c2904f7551f1f984db8543b0450ac48454ab15bb",
         "redact.py": "0f32c9000f90bb37eacbfda4c2c7b8d3f8023bd50af987bbac4686b7355863ec",
-        "tick.py": "7316e872a342899631a6ca47040fc9505d31f79a658f51c0d2dbad9a683bc847",
+        "tick.py": "084527b6a7a0a7baec837c254ad3b57ebea65a3b29f3621a6b9d331af69737da",
     }
 
     def test_oneframe_code_unchanged(self):

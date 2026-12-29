@@ -88,11 +88,13 @@ class MetaClient:
                             phase="identity")
         return {"username": me.get("username")}
 
-    def create_reel(self, video_url: str, caption: str, share_to_feed=True) -> str:
+    def create_reel(self, video_url: str, caption: str, share_to_feed=True,
+                    ai_generated=False) -> str:
         self.gate.assert_open("Instagram /media container creation")
         d = self._call("POST", f"{self.ig_user_id}/media", {
             "media_type": "REELS", "video_url": video_url, "caption": caption,
-            "share_to_feed": "true" if share_to_feed else "false"},
+            "share_to_feed": "true" if share_to_feed else "false",
+            **({"is_ai_generated": "true"} if ai_generated else {})},  # official AI info label
             phase="create", label="media")
         if not d.get("id"):
             raise MetaError("media create returned no id", phase="create")
