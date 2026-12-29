@@ -1,0 +1,18 @@
+{
+ "schema_version": "affiliate-cloud-1.0",
+ "status": "POSTED",
+ "item_ref": "afi-57cbfc45f492bd6100c9",
+ "queue_ref": "afq-sideb99-v1-bccac790",
+ "position": 1,
+ "account": "IG_SIDE_B99",
+ "target_at": "2026-12-29T18:00:00+09:00",
+ "slot_at": "2026-12-29T18:00:00+09:00",
+ "channel_profile": "COUPANG_KR",
+ "source_sha256": "af7d557d534c9577d7ca6df6cac1a7ccfe2f80e291af0e5c41d2a171a5c99cdc",
+ "media_id": "17974997631202871",
+ "post_url": "https://www.instagram.com/reel/DhidMzQtSOL/",
+ "published_at": "2026-12-29T16:00:33.811572+00:00",
+ "creation_id": "18104307023675580",
+ "run_id": "52558432568",
+ "identity_enc": "T0ZDTTGp31NeUZKWYOm3nWkdcb2Q3RsbRniJLgJQFiusZdVj/x8J7bYKe44l/Bz/jtDCChhFgvtuIuN5ESJJPamrkK6gsVHI+zORZiJ1QZ7fNqqglS7PfrDTRsF1ouFEOaWA7TzFIZi7+0950UwVV5EgqLvLrPCOMtjCh9mWk7iJBhST5vv7IDkpYd03N576+MFMhfby04PzYjhQt1i3+JrBCBY2H0k6PE9xVzstj82tkINNDtvANnKrXy3V6WYF7/v5poiY0R6cm+VK4VJlbTWY2hEj/EUQeBrVpm/KIQ9AJu6CX1XvuDJxHV9Uc7UHK7LojZCJw18+HJbydTVCfiBp/WBT7K4OO0P4iMxXbH34yyKlf0y5wmklA+TA9+fNSo4Gt0Apit9LfbyTsPMrXh1DVLCBQ8dxXDDZQgzst2wOCxiLzh1B7nyGG/x+DwZDhgyPTI6eCMjGWFz2TbHyyMCvoc/xgVCHrk43T2gSr1IgRM22i6V4bvggYFnq1A2drjazD8hD80PDTdifa72xuneYLciz6GaMewciDtKHIPSq1YfrnKHY6xt+YqFPa27bHAKo/e05ViG3t4vM2vl24vEzQWihOf9VUBWI1GZQHpo3GXhCy7JuotVPl/p1IURIusBDURPqw+rpDSHAJnWJOarrVPevlhUviAUI+/29r8xoH5fUBnL9CBVw153fOhm3podPRPQK2EKLxebjy1Wk14wzPGbavrQN9/F9Kufj2vU6c4LU2EPk2P6ZPrRQoH2K9BkyEPJjJzcmg0MI5e1pbUy4CMzIe+C/y6+U5eTpUQZL6SibBsWP1QJMnbLU"
+}
